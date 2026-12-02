@@ -1,7 +1,7 @@
 # TermHub
 
 > [!IMPORTANT]
-> **TermHub/VS-Hub was developed for N3C and funding for its development and maintenance has expired. It would be a valuable tool for people working with concept/value sets in other contexts but would need adapting. For more information, contact Sigfried Gold sigfried@jhu.edu**
+> **TermHub/VS-Hub was developed for N3C and funding for its development and maintenance has expired. It would be a valuable tool for people working with concept/value sets in other contexts but would need adapting. For more information, contact Sigfried Gold sigfried@sigfried.org. Sigfried continues to develop the code and a working demo with N3C concept sets and patient counts from 2024 is available at https://sigfried.github.io/vs-hub.**
 
 <!--
 [![Test - Frontend - Unit tests and QC](https://github.com/jhu-bids/TermHub/actions/workflows/test_frontend_unit_and_qc.yml/badge.svg)](https://github.com/jhu-bids/TermHub/actions/workflows/test_frontend_unit_and_qc.yml)
